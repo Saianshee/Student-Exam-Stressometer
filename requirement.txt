@@ -1,0 +1,4 @@
+streamlit
+panda
+scikitlearn
+joblib
